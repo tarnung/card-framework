@@ -247,6 +247,6 @@ func _reorder_card_in_hand(card: Card, from_index: int, to_index: int, with_hist
 
 
 func hold_card(card: Card) -> void:
-	if _held_cards.has(card):
+	if swap_only_on_reorder and _held_cards.has(card):
 		drop_zone.set_vertical_partitions(vertical_partitions_from_inside)
 	super.hold_card(card)
