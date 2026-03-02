@@ -325,8 +325,8 @@ func _card_can_be_added(_cards: Array) -> bool:
 ## Updates the visual positions of all cards in this container.
 ## Call this after modifying card positions or container properties.
 func update_card_ui() -> void:
-	_update_target_z_index()
-	_update_target_positions()
+	call_deferred("_update_target_z_index")
+	call_deferred("_update_target_positions")
 
 
 func _update_target_z_index() -> void:
